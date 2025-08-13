@@ -72,8 +72,8 @@ function App() {
 
   return (
     <div style={{height:'100vh'}} className='d-flex justify-content-center align-items-center w-100 bg-dark'>
-     <div className='bg-light p-5 rounded' style={{width:"500px"}}>
-       <h1 >simply interest app</h1>
+     <div className='bg-secondary p-5 rounded' style={{width:"500px"}}>
+       <h1 >Simple Interest App</h1>
        <p>calculate simple interest easily</p>
        <div className='bg-warning d-flex justify-content-center align-item-center w-100 p-4 rounded flex-column'>
         <h1>₹ { ' '}{interest}</h1>
@@ -119,7 +119,7 @@ function App() {
 
         <Stack className='mt-5' direction="row" spacing={2}>
         <Button disabled={isPrinsiple && isRate && isYear?false:true} type='submit' className='bg-success' style={{width:"200px",height:"50px"}} variant="contained">Calculate</Button>
-        <Button onClick={handlereset} style={{width:"200px",height:"50px"}} variant="outlined">reset</Button>
+        <Button onClick={handlereset} style={{width:"200px",height:"50px"}} variant="contained">reset</Button>
          
         </Stack>
         
